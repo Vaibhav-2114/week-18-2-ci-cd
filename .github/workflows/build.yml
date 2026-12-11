@@ -1,4 +1,4 @@
-  name: Build on PR 
+  name: Build on PR
 
   on:
     pull_request:
@@ -18,6 +18,9 @@
 
         - name: Install Dependencies
           run: npm install
+
+        - name: Install prisma
+          run: npm run db:generate
 
         - name: Run Build
           run: npm run build
